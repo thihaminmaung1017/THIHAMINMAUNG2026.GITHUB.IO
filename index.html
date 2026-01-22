@@ -3,11 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>hello world
-    </title>
-    <h1>bb</h1>
+    <title>Video Background Login</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <video autoplay muted loop id="bg-video">
+        <source src="mpt.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+    </video>
+
+    <div class="login-container">
+        <form id="login-form">
+            <h2>Login</h2>
+            <div class="input-group">
+                <input type="text" id="username" required placeholder="Username">
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" required placeholder="Password">
+            </div>
+            <button type="submit">Sign In</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
